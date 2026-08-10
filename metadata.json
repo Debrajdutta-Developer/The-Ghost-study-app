@@ -1,0 +1,6 @@
+{
+  "name": "The Ghost - Cybernetic University & LMS",
+  "description": "Enterprise University & LMS Platform for The Ghost institutional academy featuring Admission ID authentication, Google Classroom sync engine, HTTP 206 media streaming, autonomous AI daily tutor, digital ID card engine, and cryptographic certificate verification portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
