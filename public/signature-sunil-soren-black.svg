@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="100%" height="100%">
+  <!-- Sunil Soren - Founder & Chancellor Official Handwritten Signature (Jet Black Ink) -->
+  <g fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round">
+    <!-- FIRST NAME: "Sunil" -->
+    <path d="M 60,150 C 45,145 35,130 45,95 C 55,60 85,45 105,50 C 120,55 125,70 115,85 C 95,115 50,135 60,165 C 68,185 100,185 125,165 C 135,157 145,142 155,130" stroke-width="5.5" />
+    <path d="M 155,130 L 160,155 C 162,165 178,165 182,150 L 186,132 L 190,155" stroke-width="4.5" />
+    <path d="M 190,155 C 195,140 205,132 215,134 C 225,136 228,145 228,155 L 232,135 C 238,132 248,133 252,142 L 255,155" stroke-width="4.5" />
+    <path d="M 255,155 L 268,135 L 272,155 C 275,160 282,158 288,148" stroke-width="4.5" />
+    <circle cx="270" cy="118" r="3.5" fill="#000000" stroke="none" />
+    <path d="M 288,148 C 295,135 305,80 312,65 C 318,52 328,58 322,80 L 310,155 C 310,165 320,165 330,158" stroke-width="5" />
+
+    <!-- LAST NAME: "Soren" -->
+    <path d="M 360,150 C 345,145 338,128 348,92 C 358,58 385,45 405,50 C 420,55 422,70 412,85 C 392,115 352,135 362,165 C 370,185 400,182 422,160" stroke-width="5.5" />
+    <path d="M 422,160 C 435,142 450,140 452,152 C 454,162 440,168 430,162 C 424,158 428,144 445,142 L 458,140" stroke-width="4.5" />
+    <path d="M 458,140 C 465,132 475,134 478,140 L 476,155" stroke-width="4.5" />
+    <path d="M 476,155 C 482,140 495,136 498,144 C 500,152 488,158 480,156 L 505,152" stroke-width="4.5" />
+    <path d="M 505,152 C 510,140 518,136 526,140 L 528,156 C 532,142 542,138 548,145 L 552,160" stroke-width="4.5" />
+
+    <!-- UNDERLINE WITH SWEEPING OFFICIAL ACCREDITATION FLOURISH -->
+    <path d="M 45,195 C 25,195 15,210 28,217 C 50,225 150,212 300,206 C 420,200 510,196 565,194" stroke-width="5" />
+  </g>
+</svg>

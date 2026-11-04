@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { ShieldAlert, Mic, MicOff, Eye, Cpu, AlertTriangle, CheckCircle2, Lock, Volume2, Sparkles, Send, RefreshCw } from 'lucide-react';
+import { ShieldAlert, Mic, MicOff, Eye, Cpu, AlertTriangle, CheckCircle2, Lock, Volume2, Sparkles, Send, RefreshCw, Award } from 'lucide-react';
+import { AuthenticCertificate } from '../components/AuthenticCertificate';
 
 interface AdversarialQuestion {
   id: string;
@@ -12,7 +13,7 @@ interface AdversarialQuestion {
 }
 
 export const AdversarialExamPage: React.FC = () => {
-  const [activeSubTab, setActiveSubTab] = useState<'perturbations' | 'oral_viva' | 'grounded_probing'>('perturbations');
+  const [activeSubTab, setActiveSubTab] = useState<'perturbations' | 'oral_viva' | 'grounded_probing' | 'graduation_cert'>('perturbations');
 
   // SubTab 1: Adversarial Perturbations State
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
@@ -141,6 +142,17 @@ export const AdversarialExamPage: React.FC = () => {
           }`}
         >
           <Lock className="w-4 h-4 text-emerald-400" /> Grounded Work Probing
+        </button>
+
+        <button
+          onClick={() => setActiveSubTab('graduation_cert')}
+          className={`px-4 py-2.5 rounded-xl transition-all flex items-center gap-2 ${
+            activeSubTab === 'graduation_cert'
+              ? 'bg-gradient-to-r from-amber-500/30 to-amber-600/30 text-amber-300 border border-amber-500/50 font-bold shadow-lg shadow-amber-950/40'
+              : 'text-amber-400/80 hover:text-amber-300'
+          }`}
+        >
+          <Award className="w-4 h-4 text-amber-400" /> Official Degree & Certificate
         </button>
       </div>
 
@@ -321,6 +333,13 @@ export const AdversarialExamPage: React.FC = () => {
               </div>
             )}
           </div>
+        </div>
+      )}
+
+      {/* SubTab 4: Official Graduation Degree & Verification */}
+      {activeSubTab === 'graduation_cert' && (
+        <div className="space-y-4">
+          <AuthenticCertificate />
         </div>
       )}
     </div>

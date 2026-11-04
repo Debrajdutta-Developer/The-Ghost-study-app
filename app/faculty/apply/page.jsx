@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { UserCheck, FileText, Send, CheckCircle2, ArrowLeft, Cpu, BookOpen, Clock } from 'lucide-react';
+import { PassportPhotoUpload } from '../../../src/components/PassportPhotoUpload';
 
 export default function FacultyApplyPage({ onBackToLogin }) {
   const [courses, setCourses] = useState([]);
@@ -8,7 +9,7 @@ export default function FacultyApplyPage({ onBackToLogin }) {
     email: '',
     qualification: '',
     resumeUrl: 'https://arxiv.org/pdf/2401.00000',
-    photoUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400',
+    photoUrl: '',
     streamType: 'OTHER',
     customCourseName: '',
     customCourseDuration: '6M',
@@ -120,6 +121,16 @@ export default function FacultyApplyPage({ onBackToLogin }) {
 
         {examState === 'FORM' && (
           <form onSubmit={startAiExam} className="space-y-4 font-sans text-xs">
+            {/* Passport Size Photo Capture / Upload */}
+            <div className="p-4 bg-slate-950/80 border border-slate-800 rounded-2xl">
+              <PassportPhotoUpload
+                photoUrl={formData.photoUrl}
+                onChange={(base64) => setFormData({ ...formData, photoUrl: base64 })}
+                label="FACULTY PASSPORT SIZE PHOTO"
+                theme="purple"
+              />
+            </div>
+
             <div>
               <label className="block font-mono text-slate-400 uppercase mb-1">Candidate Full Name (Sir / Madam)</label>
               <input
@@ -301,7 +312,7 @@ export default function FacultyApplyPage({ onBackToLogin }) {
             <CheckCircle2 className="w-12 h-12 text-cyan-400 mx-auto animate-bounce" />
             <h3 className="text-base font-bold text-cyan-300">VETTING REQUEST TRANSMITTED TO GODFATHER AUTHORITY</h3>
             <p className="text-xs text-slate-300 font-sans">
-              Application record <span className="text-cyan-400 font-mono">{result.applicationId}</span> dispatched to Godfather Authority (<span className="text-white font-bold">debrajdutta200de@gmail.com</span>).
+              Application record <span className="text-cyan-400 font-mono">{result.applicationId}</span> dispatched to Godfather Authority (<span className="text-white font-bold">sunilsoren@gmail.com</span>).
             </p>
             {formData.streamType === 'OTHER' && (
               <div className="p-3 bg-slate-950 border border-slate-800 rounded-xl text-left text-xs text-cyan-300 font-mono">

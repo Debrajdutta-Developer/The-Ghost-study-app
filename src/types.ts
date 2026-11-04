@@ -16,6 +16,10 @@ export interface Student {
   cryptographicUuid: string;
   academicScore: number;
   role?: UserRole;
+  isGodfather?: boolean;
+  omniAccess?: boolean;
+  email?: string;
+  facultyId?: string;
 }
 
 export interface Faculty {
@@ -86,13 +90,47 @@ export interface Certificate {
   certificateId: string;
   studentId: string;
   studentName: string;
+  studentEmail?: string;
+  studentAdmissionId?: string;
+  studentPhoto?: string;
   trackTitle: string;
   durationMonths: number;
   totalScore: number;
+  grade?: string;
   godfatherSignatureHash: string;
   sha256Hash: string;
   issueDate: string;
   verificationStatus: string;
+  authorityName?: string;
+  authorityTitle?: string;
+  skillsVerified?: string[];
+  marksBreakdown?: {
+    dppScore: number;
+    labScore: number;
+    aitsScore: number;
+    finalExamScore: number;
+  };
+}
+
+export interface CredentialAuditLogEntry {
+  id: string;
+  timestamp: string;
+  studentId: string;
+  studentName: string;
+  studentEmail?: string;
+  adminIdentifier: string;
+  adminSessionId?: string;
+  certificateId: string;
+  actionType: 'CERTIFICATE_GENERATION' | 'CREDENTIAL_ISSUANCE' | 'SCORE_OVERRIDE' | 'KEY_ROTATION_REISSUE';
+  trackTitle: string;
+  trackCode?: string;
+  score: number;
+  grade?: string;
+  sha256Hash: string;
+  godfatherSignatureHash?: string;
+  status: 'VERIFIED' | 'REVOKED' | 'ACTIVE';
+  ipAddress?: string;
+  notes?: string;
 }
 
 export interface PubSubLogEntry {

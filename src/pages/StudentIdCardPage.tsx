@@ -250,9 +250,13 @@ export const StudentIdCardPage: React.FC<StudentIdCardPageProps> = ({ student })
 
           {/* Footer Bar with Godfather Signature & Scannable Barcode/QR */}
           <div className="pt-2 border-t border-slate-800 flex justify-between items-end z-10">
-            <div>
-              <div className="text-[8px] font-mono text-slate-400 uppercase">Administrative Signature Overlay</div>
-              <div className="text-[12px] font-serif italic text-cyan-300 font-bold">The Godfather</div>
+            <div className="flex items-center gap-3">
+              <img src="/stamp-ghost-company.svg" alt="Official Stamp" className="w-10 h-10 object-contain rounded-full brightness-125" />
+              <div>
+                <div className="text-[8px] font-mono text-slate-400 uppercase">Godfather Digital Signature</div>
+                <img src="/signature-godfather.svg" alt="Sunil Soren Signature" className="h-6 max-w-[120px] object-contain filter invert brightness-200" />
+                <div className="text-[7.5px] font-mono text-cyan-400 font-bold">SUNIL SOREN • GODFATHER</div>
+              </div>
             </div>
             {qrCodeUrl && (
               <div className="flex items-center gap-2">

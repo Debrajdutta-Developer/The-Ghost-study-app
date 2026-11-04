@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { Shield, Key, UserCheck, CheckCircle2, AlertTriangle, Cpu, Layers, FileText, Send, Lock, Eye, BookOpen } from 'lucide-react';
+import { Shield, Key, UserCheck, CheckCircle2, AlertTriangle, Cpu, Layers, FileText, Send, Lock, Eye, BookOpen, Award } from 'lucide-react';
 import { CS_TRACKS, TrackInfo } from '../data/tracksData';
+import { CredentialModificationAuditLog } from '../components/CredentialModificationAuditLog';
 
 interface CandidateApplication {
   id: string;
@@ -123,6 +124,9 @@ export const AdminGodfatherCorePage: React.FC = () => {
           <p className="text-[11px] text-slate-400 font-sans">Isolated administrative workspace & candidate vetting.</p>
         </div>
       </div>
+
+      {/* Credential Modification Audit Log (Godfather Session Historic Ledger) */}
+      <CredentialModificationAuditLog adminIdentifier="GODFATHER_SOVEREIGN_ROOT (sunilsoren@gmail.com)" />
 
       {/* Candidate Faculty Vetting Panel */}
       <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">

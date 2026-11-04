@@ -120,9 +120,13 @@ export default function StudentIdCardPage() {
 
           {/* Footer Bar */}
           <div className="pt-2 border-t border-slate-800 flex justify-between items-end">
-            <div>
-              <div className="text-[8px] font-mono text-slate-400 uppercase">Godfather Digital Signature</div>
-              <div className="text-[11px] font-serif italic text-cyan-200">The Godfather</div>
+            <div className="flex items-center gap-3">
+              <img src="/stamp-ghost-company.svg" alt="Official Stamp" className="w-10 h-10 object-contain rounded-full brightness-125" />
+              <div>
+                <div className="text-[8px] font-mono text-slate-400 uppercase">Godfather Digital Signature</div>
+                <img src="/signature-godfather.svg" alt="Sunil Soren Signature" className="h-6 max-w-[120px] object-contain filter invert brightness-200" />
+                <div className="text-[7.5px] font-mono text-cyan-400 font-bold">SUNIL SOREN • GODFATHER</div>
+              </div>
             </div>
             <div className="text-right">
               <div className="text-[8px] font-mono text-slate-400">ISSUED: {student.issueDate}</div>

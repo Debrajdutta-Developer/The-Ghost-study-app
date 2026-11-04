@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" width="100%" height="100%">
+  <!-- Prof. Sunil Saren - Official Academic Dean Digital Signature -->
+  <g fill="none" stroke="#002b80" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Capital 'S' for Sunil -->
+    <path d="M 60,70 C 50,40 100,25 110,40 C 120,55 50,85 55,105 C 60,125 115,120 125,105 L 140,110" stroke-width="4.5" />
+    <!-- 'u' -->
+    <path d="M 140,110 Q 148,122 155,108 Q 162,122 168,108" stroke-width="3.8" />
+    <!-- 'n' -->
+    <path d="M 168,108 Q 175,98 180,108 Q 188,98 194,110" stroke-width="3.8" />
+    <!-- 'i' -->
+    <path d="M 194,110 L 202,106 L 202,118" stroke-width="3.8" />
+    <circle cx="202" cy="94" r="3" fill="#002b80" stroke="none" />
+    <!-- 'l' -->
+    <path d="M 202,118 C 206,90 215,50 218,45 C 222,40 226,48 222,118" stroke-width="4" />
+
+    <!-- Capital 'S' for Saren -->
+    <path d="M 260,70 C 250,40 300,25 310,40 C 320,55 250,85 255,105 C 260,125 315,120 325,105 L 340,110" stroke-width="4.5" />
+    <!-- 'a' -->
+    <path d="M 340,110 C 346,98 358,96 364,104 C 368,110 364,118 354,118 C 346,118 350,104 370,102 L 372,114" stroke-width="3.8" />
+    <!-- 'r' -->
+    <path d="M 372,114 Q 380,102 386,104 Q 392,106 388,118" stroke-width="3.8" />
+    <!-- 'e' -->
+    <path d="M 388,118 Q 402,102 396,96 Q 388,98 394,118" stroke-width="3.8" />
+    <!-- 'n' with flourish tail -->
+    <path d="M 394,118 Q 402,102 408,112 Q 416,102 422,114 C 430,120 450,118 470,112" stroke-width="3.8" />
+
+    <!-- Underline stroke -->
+    <path d="M 50,140 C 150,135 320,132 460,136" stroke-width="4" />
+  </g>
+</svg>

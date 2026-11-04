@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="100%" height="100%">
+  <!-- Debraj Dutta - Founder & Chancellor Official Handwritten Signature -->
+  <g fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round">
+    <!-- FIRST NAME: "Debraj" -->
+    <path d="M 50,70 L 50,175 C 50,185 62,185 70,175 C 90,150 145,70 115,55 C 80,40 50,90 50,175" stroke-width="5.5" />
+    <path d="M 50,175 C 65,185 95,182 120,165" stroke-width="5" />
+    <path d="M 125,160 C 135,145 150,142 152,154 C 154,164 140,170 130,164 C 124,160 128,146 145,144 L 158,142" stroke-width="4.5" />
+    <path d="M 158,142 C 168,125 178,75 185,62 C 190,52 198,58 194,78 L 186,170 C 188,178 202,176 210,164 C 216,155 214,142 202,142 L 215,145" stroke-width="4.5" />
+    <path d="M 215,145 C 220,135 230,135 235,142 L 234,165" stroke-width="4.5" />
+    <path d="M 234,165 C 242,148 260,146 265,158 C 268,168 255,175 245,168 C 240,162 250,145 264,145 L 268,172" stroke-width="4.5" />
+    <path d="M 268,172 L 278,144 L 285,165 L 288,210 C 290,225 272,230 262,215 C 255,205 275,190 295,185" stroke-width="5" />
+    <circle cx="282" cy="128" r="3.5" fill="#000000" stroke="none" />
+
+    <!-- LAST NAME: "Dutta" -->
+    <path d="M 330,70 L 330,175 C 330,185 342,185 350,175 C 370,150 425,70 395,55 C 360,40 330,90 330,175" stroke-width="5.5" />
+    <path d="M 330,175 C 345,185 375,182 400,165" stroke-width="5" />
+    <path d="M 405,160 L 412,172 C 418,178 430,176 434,165 L 438,148 L 442,172" stroke-width="4.5" />
+    <path d="M 445,170 L 452,125 C 454,115 456,115 458,125 L 460,172 C 462,178 472,176 476,168 L 482,125 C 484,115 486,115 488,125 L 490,172" stroke-width="4.5" />
+    <path d="M 442,138 L 498,136" stroke-width="4.5" />
+    <path d="M 495,170 C 502,152 520,150 525,162 C 528,172 515,178 505,172 C 500,166 510,149 524,149 L 528,172" stroke-width="4.5" />
+
+    <!-- UNDERLINE WITH SWEEPING ACCREDITATION FLOURISH -->
+    <path d="M 40,205 C 20,205 10,218 25,224 C 60,232 180,216 330,210 C 440,204 530,200 580,198" stroke-width="5" />
+    <circle cx="586" cy="198" r="4" fill="#000000" stroke="none" />
+    <circle cx="598" cy="198" r="4" fill="#000000" stroke="none" />
+  </g>
+</svg>

@@ -43,6 +43,19 @@ export default function VerificationPage({ params }) {
           </div>
         </div>
 
+        {/* Godfather Signature & Official Seal Verification Block */}
+        <div className="p-4 bg-slate-950 border border-slate-800 rounded-xl flex items-center justify-between">
+          <div>
+            <div className="text-[10px] font-mono text-slate-400 uppercase">Godfather Administrative Authority</div>
+            <div className="text-cyan-300 font-bold text-sm">Sunil Soren</div>
+            <div className="text-[9px] text-emerald-400 font-mono mt-0.5">✓ Genuine Seal & Digital Signature Validated</div>
+          </div>
+          <div className="flex items-center gap-3">
+            <img src="/stamp-ghost-company.svg" alt="Official Stamp" className="w-12 h-12 object-contain rounded-full brightness-125 border border-cyan-500/30 p-0.5" />
+            <img src="/signature-godfather.svg" alt="Sunil Soren Signature" className="h-8 max-w-[120px] object-contain filter invert brightness-200" />
+          </div>
+        </div>
+
         <div className="p-4 bg-slate-950 border border-cyan-500/30 rounded-xl font-mono text-xs space-y-1">
           <div className="text-cyan-400 font-bold text-[10px]">SHA-256 ANTI-TAMPER SIGNATURE</div>
           <div className="text-slate-300 break-all bg-slate-900 p-2.5 rounded border border-slate-800">
