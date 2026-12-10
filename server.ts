@@ -62,6 +62,26 @@ function getHostUrl(req: express.Request): string {
 app.use(express.json({ limit: '50mb' }));
 app.use(express.urlencoded({ limit: '50mb', extended: true }));
 
+// SECURITY HOTFIX: legacy identity-card and sovereign login flows are fail-closed.
+// These endpoints previously accepted hard-coded credentials, predictable PINs,
+// mock identities, and fabricated session tokens. Do not remove this guard until
+// they are replaced by verified, persistent authentication and authorization.
+const LEGACY_AUTH_PATHS = [
+  '/api/godfather/login',
+  '/api/student/login',
+  '/api/auth/login',
+  '/api/auth/student-id-login',
+  '/api/faculty/login',
+];
+app.use(LEGACY_AUTH_PATHS, (_req, res) => {
+  return res.status(503).json({
+    success: false,
+    code: 'AUTH_MIGRATION_REQUIRED',
+    message: 'Sign-in is temporarily unavailable while account security is upgraded. Please try again later.',
+  });
+});
+
+
 // Sample MP4 Video Buffer cache for zero-error stream playback
 let cachedVideoBuffer: Buffer | null = null;
 async function getVideoBuffer(): Promise<Buffer | null> {
